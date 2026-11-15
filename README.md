@@ -1,5 +1,22 @@
 
 ```text
+TOTAL LINES OF CODE: 1,347,285
+----------------------------------------
+C/C++               75,196 lines
+Python             761,388 lines
+JS/TypeScript      500,022 lines
+Verilog              4,965 lines
+Java                   889 lines
+Bash                 4,530 lines
+Go                     156 lines
+MATLAB                  82 lines
+PHP                     57 lines
+----------------------------------------
+Last Updated: 2026-11-15 06:03 UTC
+```
+
+
+```text
 TOTAL LINES OF CODE: 1,315,188
 ----------------------------------------
 C/C++               75,196 lines
