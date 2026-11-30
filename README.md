@@ -1,37 +1,4 @@
 
-```text
-TOTAL LINES OF CODE: 1,426,824
-----------------------------------------
-C/C++               75,196 lines
-Python             807,004 lines
-JS/TypeScript      533,430 lines
-Verilog              4,965 lines
-Java                   889 lines
-Bash                 5,045 lines
-Go                     156 lines
-MATLAB                  82 lines
-PHP                     57 lines
-----------------------------------------
-Last Updated: 2026-11-29 07:01 UTC
-```
-
-
-```text
-TOTAL LINES OF CODE: 1,396,963
-----------------------------------------
-C/C++               75,196 lines
-Python             789,456 lines
-JS/TypeScript      521,401 lines
-Verilog              4,965 lines
-Java                   889 lines
-Bash                 4,761 lines
-Go                     156 lines
-MATLAB                  82 lines
-PHP                     57 lines
-----------------------------------------
-Last Updated: 2026-11-22 06:23 UTC
-```
-
 # Currently Working On
 
  * _[MakeyDooey](https://github.com/MakeyDooey)_: An end-to-end development platform for real-time control applications, combining the accessibility of hobbyist microcontroller boards with the safety and robustness of industrial PLCs. The platform encompasses: a set of custom embedded boards, each with ruggedized modular enclosures, firmware for real-time deterministic control, a progressive web app IDE, and a demo element showcasing the extent of our platform’s capabilities involving the fine movement of a prosthetic hard. (2026 BU ECE Senior Design Project #13)
@@ -48,20 +15,21 @@ Last Updated: 2026-11-22 06:23 UTC
 ## Tech Stack
 
 ```text
-TOTAL LINES OF CODE: 1,347,285
+TOTAL LINES OF CODE: 1,426,824
 ----------------------------------------
 C/C++               75,196 lines
-Python             761,388 lines
-JS/TypeScript      500,022 lines
+Python             807,004 lines
+JS/TypeScript      533,430 lines
 Verilog              4,965 lines
 Java                   889 lines
-Bash                 4,530 lines
+Bash                 5,045 lines
 Go                     156 lines
 MATLAB                  82 lines
 PHP                     57 lines
 ----------------------------------------
-Last Updated: 2026-11-15 06:03 UTC
+Last Updated: 2026-11-29 07:01 UTC
 ```
+
 
 ## Libraries and Frameworks
 
