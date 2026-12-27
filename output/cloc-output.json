@@ -1,22 +1,22 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 25.336669921875,
-  "n_files"            : 9878,
-  "n_lines"            : 2425964,
-  "files_per_second"   : 389.869703889997,
-  "lines_per_second"   : 95749.1259696085,
+  "elapsed_seconds"    : 26.3162550926208,
+  "n_files"            : 10046,
+  "n_lines"            : 2480252,
+  "files_per_second"   : 381.741245653791,
+  "lines_per_second"   : 94247.9084227858,
   "report_file"        : "../output/cloc-output.json"},
 "Python" :{
-  "nFiles": 5365,
-  "blank": 237915,
-  "comment": 219848,
-  "code": 938558},
+  "nFiles": 5458,
+  "blank": 243847,
+  "comment": 223022,
+  "code": 964108},
 "TypeScript" :{
-  "nFiles": 2911,
-  "blank": 51781,
-  "comment": 115432,
-  "code": 472064},
+  "nFiles": 2983,
+  "blank": 53312,
+  "comment": 117530,
+  "code": 487926},
 "JavaScript" :{
   "nFiles": 114,
   "blank": 4096,
@@ -28,10 +28,10 @@
   "comment": 14883,
   "code": 40211},
 "Ruby" :{
-  "nFiles": 828,
-  "blank": 8434,
-  "comment": 8917,
-  "code": 37581},
+  "nFiles": 831,
+  "blank": 8447,
+  "comment": 8893,
+  "code": 37755},
 "C/C++ Header" :{
   "nFiles": 157,
   "blank": 10506,
@@ -39,9 +39,9 @@
   "code": 32909},
 "Bourne Shell" :{
   "nFiles": 85,
-  "blank": 935,
-  "comment": 1388,
-  "code": 5307},
+  "blank": 933,
+  "comment": 1385,
+  "code": 5290},
 "Verilog-SystemVerilog" :{
   "nFiles": 119,
   "blank": 1312,
@@ -153,7 +153,7 @@
   "comment": 18,
   "code": 0},
 "SUM": {
-  "blank": 325634,
-  "comment": 424203,
-  "code": 1676127,
-  "nFiles": 9878} }
+  "blank": 333108,
+  "comment": 429448,
+  "code": 1717696,
+  "nFiles": 10046} }
